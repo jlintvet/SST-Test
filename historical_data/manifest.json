@@ -13727,28 +13727,26 @@
       "max_temp": 80.4199780273438
     }
   ],
-  "2026-02-19": [
+  "2026-12-07": [
     {
-      "date": "2026-02-19",
-      "timestamp": "2026-02-19T12:00:00Z",
-      "ds_id": "noaacwBLENDEDsstDNDaily",
-      "ds_name": "Geo-Polar Blended 5km (Gap-Free)",
-      "image": "sst_noaacwBLENDEDsstDNDaily_20260219T120000.png",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T09:00:00Z",
+      "ds_id": "jplMURSST41",
+      "ds_name": "MUR SST 1km (Highest Resolution)",
+      "image": "sst_jplMURSST41_20261207T090000.png",
       "bounds": [
         [
-          30.024999618530273,
-          -77.4749984741211
+          30.0,
+          -77.5
         ],
         [
-          39.025001525878906,
-          -67.9749984741211
+          39.0,
+          -68.0
         ]
       ],
-      "min_temp": 35.99310889625549,
-      "max_temp": 73.435990524292
-    }
-  ],
-  "2026-12-07": [
+      "min_temp": 56.501599999999996,
+      "max_temp": 80.339
+    },
     {
       "date": "2026-12-07",
       "timestamp": "2026-12-07T12:00:00Z",
@@ -13786,6 +13784,86 @@
       ],
       "min_temp": 55.68799560546879,
       "max_temp": 79.91598022460943
+    }
+  ],
+  "2026-12-08": [
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T09:00:00Z",
+      "ds_id": "jplMURSST41",
+      "ds_name": "MUR SST 1km (Highest Resolution)",
+      "image": "sst_jplMURSST41_20261208T090000.png",
+      "bounds": [
+        [
+          30.0,
+          -77.5
+        ],
+        [
+          39.0,
+          -68.0
+        ]
+      ],
+      "min_temp": 56.4422,
+      "max_temp": 80.321
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T12:00:00Z",
+      "ds_id": "noaacwBLENDEDsstDNDaily",
+      "ds_name": "Geo-Polar Blended 5km (Gap-Free)",
+      "image": "sst_noaacwBLENDEDsstDNDaily_20261208T120000.png",
+      "bounds": [
+        [
+          30.024999618530273,
+          -77.4749984741211
+        ],
+        [
+          39.025001525878906,
+          -67.9749984741211
+        ]
+      ],
+      "min_temp": 55.16598949432373,
+      "max_temp": 79.66398887634278
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T12:00:00Z",
+      "ds_id": "noaacwLEOACSPOSSTL3SnrtKDaily",
+      "ds_name": "VIIRS+AVHRR Super-Collated 2km",
+      "image": "sst_noaacwLEOACSPOSSTL3SnrtKDaily_20261208T120000.png",
+      "bounds": [
+        [
+          30.010000228881836,
+          -77.48999786376953
+        ],
+        [
+          39.0099983215332,
+          -67.98999786376953
+        ]
+      ],
+      "min_temp": 54.96800659179692,
+      "max_temp": 79.79002197265629
+    }
+  ],
+  "2026-02-19": [
+    {
+      "date": "2026-02-19",
+      "timestamp": "2026-02-19T12:00:00Z",
+      "ds_id": "noaacwBLENDEDsstDNDaily",
+      "ds_name": "Geo-Polar Blended 5km (Gap-Free)",
+      "image": "sst_noaacwBLENDEDsstDNDaily_20260219T120000.png",
+      "bounds": [
+        [
+          30.024999618530273,
+          -77.4749984741211
+        ],
+        [
+          39.025001525878906,
+          -67.9749984741211
+        ]
+      ],
+      "min_temp": 35.99310889625549,
+      "max_temp": 73.435990524292
     }
   ]
 }
