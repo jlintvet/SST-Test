@@ -14022,28 +14022,26 @@
       "max_temp": 79.91598022460943
     }
   ],
-  "2026-02-19": [
+  "2026-12-12": [
     {
-      "date": "2026-02-19",
-      "timestamp": "2026-02-19T12:00:00Z",
-      "ds_id": "noaacwBLENDEDsstDNDaily",
-      "ds_name": "Geo-Polar Blended 5km (Gap-Free)",
-      "image": "sst_noaacwBLENDEDsstDNDaily_20260219T120000.png",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T09:00:00Z",
+      "ds_id": "jplMURSST41",
+      "ds_name": "MUR SST 1km (Highest Resolution)",
+      "image": "sst_jplMURSST41_20261212T090000.png",
       "bounds": [
         [
-          30.024999618530273,
-          -77.4749984741211
+          30.0,
+          -77.5
         ],
         [
-          39.025001525878906,
-          -67.9749984741211
+          39.0,
+          -68.0
         ]
       ],
-      "min_temp": 35.99310889625549,
-      "max_temp": 73.435990524292
-    }
-  ],
-  "2026-12-12": [
+      "min_temp": 54.455,
+      "max_temp": 80.3858
+    },
     {
       "date": "2026-12-12",
       "timestamp": "2026-12-12T12:00:00Z",
@@ -14081,6 +14079,67 @@
       ],
       "min_temp": 53.2220043945313,
       "max_temp": 80.07797363281254
+    }
+  ],
+  "2026-12-13": [
+    {
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T09:00:00Z",
+      "ds_id": "jplMURSST41",
+      "ds_name": "MUR SST 1km (Highest Resolution)",
+      "image": "sst_jplMURSST41_20261213T090000.png",
+      "bounds": [
+        [
+          30.0,
+          -77.5
+        ],
+        [
+          39.0,
+          -68.0
+        ]
+      ],
+      "min_temp": 54.5342,
+      "max_temp": 80.3372
+    },
+    {
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T12:00:00Z",
+      "ds_id": "noaacwLEOACSPOSSTL3SnrtKDaily",
+      "ds_name": "VIIRS+AVHRR Super-Collated 2km",
+      "image": "sst_noaacwLEOACSPOSSTL3SnrtKDaily_20261213T120000.png",
+      "bounds": [
+        [
+          30.010000228881836,
+          -77.48999786376953
+        ],
+        [
+          39.0099983215332,
+          -67.98999786376953
+        ]
+      ],
+      "min_temp": 53.75300109863286,
+      "max_temp": 79.86198242187504
+    }
+  ],
+  "2026-02-19": [
+    {
+      "date": "2026-02-19",
+      "timestamp": "2026-02-19T12:00:00Z",
+      "ds_id": "noaacwBLENDEDsstDNDaily",
+      "ds_name": "Geo-Polar Blended 5km (Gap-Free)",
+      "image": "sst_noaacwBLENDEDsstDNDaily_20260219T120000.png",
+      "bounds": [
+        [
+          30.024999618530273,
+          -77.4749984741211
+        ],
+        [
+          39.025001525878906,
+          -67.9749984741211
+        ]
+      ],
+      "min_temp": 35.99310889625549,
+      "max_temp": 73.435990524292
     }
   ]
 }
