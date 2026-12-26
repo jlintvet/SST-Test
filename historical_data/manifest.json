@@ -14808,6 +14808,44 @@
       ],
       "min_temp": 52.2482,
       "max_temp": 78.9836
+    },
+    {
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T12:00:00Z",
+      "ds_id": "noaacwBLENDEDsstDNDaily",
+      "ds_name": "Geo-Polar Blended 5km (Gap-Free)",
+      "image": "sst_noaacwBLENDEDsstDNDaily_20261225T120000.png",
+      "bounds": [
+        [
+          30.024999618530273,
+          -77.4749984741211
+        ],
+        [
+          39.025001525878906,
+          -67.9749984741211
+        ]
+      ],
+      "min_temp": 51.25998935699463,
+      "max_temp": 78.78198928833008
+    },
+    {
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T12:00:00Z",
+      "ds_id": "noaacwLEOACSPOSSTL3SnrtKDaily",
+      "ds_name": "VIIRS+AVHRR Super-Collated 2km",
+      "image": "sst_noaacwLEOACSPOSSTL3SnrtKDaily_20261225T120000.png",
+      "bounds": [
+        [
+          30.010000228881836,
+          -77.48999786376953
+        ],
+        [
+          39.0099983215332,
+          -67.98999786376953
+        ]
+      ],
+      "min_temp": 50.39599121093754,
+      "max_temp": 81.04998901367192
     }
   ],
   "2026-02-19": [
