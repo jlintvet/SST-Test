@@ -15163,5 +15163,26 @@
       "min_temp": 35.99310889625549,
       "max_temp": 73.435990524292
     }
+  ],
+  "2026-12-31": [
+    {
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T12:00:00Z",
+      "ds_id": "noaacwLEOACSPOSSTL3SnrtKDaily",
+      "ds_name": "VIIRS+AVHRR Super-Collated 2km",
+      "image": "sst_noaacwLEOACSPOSSTL3SnrtKDaily_20261231T120000.png",
+      "bounds": [
+        [
+          30.010000228881836,
+          -77.48999786376953
+        ],
+        [
+          39.0099983215332,
+          -67.98999786376953
+        ]
+      ],
+      "min_temp": 47.22797363281254,
+      "max_temp": 79.16001098632816
+    }
   ]
 }
